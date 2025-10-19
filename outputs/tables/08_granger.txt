@@ -1,0 +1,29 @@
+
+> cat("FD → AGP?\n")
+FD → AGP?
+
+> print(g1)
+Granger causality test
+
+Model 1: log_AGP ~ Lags(log_AGP, 1:2) + Lags(log_FD, 1:2)
+Model 2: log_AGP ~ Lags(log_AGP, 1:2)
+  Res.Df Df      F Pr(>F)
+1     11                 
+2     13 -2 2.8444  0.101
+
+> cat("\nAGP → FD?\n")
+
+AGP → FD?
+
+> print(g2)
+Granger causality test
+
+Model 1: log_FD ~ Lags(log_FD, 1:2) + Lags(log_AGP, 1:2)
+Model 2: log_FD ~ Lags(log_FD, 1:2)
+  Res.Df Df      F  Pr(>F)  
+1     11                    
+2     13 -2 5.5259 0.02181 *
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+> sink()

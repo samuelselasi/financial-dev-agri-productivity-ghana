@@ -1,0 +1,37 @@
+
+> cat("Breusch-Godfrey AR(2):\n")
+Breusch-Godfrey AR(2):
+
+> print(bg)
+
+	Breusch-Godfrey test for serial correlation of order up to 2
+
+data:  fit_lm
+LM test = 12.375, df = 2, p-value = 0.002055
+
+
+> cat("\nBreusch-Pagan:\n")
+
+Breusch-Pagan:
+
+> print(bp)
+
+	studentized Breusch-Pagan test
+
+data:  fit_lm
+BP = 6.7506, df = 11, p-value = 0.8189
+
+
+> cat("\nJarque-Bera:\n")
+
+Jarque-Bera:
+
+> print(jb)
+
+	Jarque Bera Test
+
+data:  residuals(fit_lm)
+X-squared = 0.4315, df = 2, p-value = 0.8059
+
+
+> sink()

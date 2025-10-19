@@ -1,0 +1,47 @@
+
+> cat("Order:", paste(order_vec, collapse = ", "), "\nNote:", 
++     note, "\n\n")
+Order: 1, 1, 1, 1, 1, 1 
+Note: manual default c(1,1,1,1,1,1) 
+
+
+> print(summary(model))
+
+Time series regression with "ts" data:
+Start = 2, End = 18
+
+Call:
+dynlm::dynlm(formula = full_formula, data = data, start = start, 
+    end = end)
+
+Residuals:
+         2          3          4          5          6          7          8 
+-4.625e-03  4.414e-03  2.819e-04  7.987e-03  4.540e-04 -6.310e-03 -5.239e-03 
+         9         10         11         12         13         14         15 
+-1.623e-03  8.998e-03 -2.068e-03 -7.711e-03  3.260e-03 -7.442e-05 -2.482e-04 
+        16         17         18 
+ 3.229e-03  2.060e-03 -2.785e-03 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    6.91568    1.80016   3.842 0.012103 *  
+L(log_AGP, 1)  0.77850    0.07934   9.812 0.000187 ***
+log_FD        -0.19556    0.02958  -6.612 0.001190 ** 
+L(log_FD, 1)  -0.12672    0.02775  -4.566 0.006025 ** 
+log_GCF        0.15542    0.02257   6.885 0.000989 ***
+L(log_GCF, 1) -0.25253    0.02560  -9.865 0.000182 ***
+log_INF       -0.53432    0.09028  -5.919 0.001962 ** 
+L(log_INF, 1)  1.19444    0.14624   8.167 0.000447 ***
+log_EXR        0.15533    0.04008   3.875 0.011696 *  
+L(log_EXR, 1) -0.05123    0.03686  -1.390 0.223192    
+log_LAB       -0.48501    0.05805  -8.356 0.000402 ***
+L(log_LAB, 1)  0.38557    0.07129   5.409 0.002922 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.008398 on 5 degrees of freedom
+Multiple R-squared:  0.9995,	Adjusted R-squared:  0.9985 
+F-statistic:   956 on 11 and 5 DF,  p-value: 1.424e-07
+
+
+> sink()

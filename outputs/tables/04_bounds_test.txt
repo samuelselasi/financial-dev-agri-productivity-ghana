@@ -1,0 +1,14 @@
+
+> print(btest)
+
+	Bounds F-test (Wald) for no cointegration
+
+data:  d(log_AGP) ~ L(log_AGP, 1) + L(log_FD, 1) + L(log_GCF, 1) + L(log_INF,     1) + L(log_EXR, 1) + L(log_LAB, 1) + d(log_FD) + d(log_GCF) +     d(log_INF) + d(log_EXR) + d(log_LAB)
+F = 20.686, p-value = 1e-06
+alternative hypothesis: Possible cointegration
+null values:
+   k    T 
+   5 1000 
+
+
+> sink()

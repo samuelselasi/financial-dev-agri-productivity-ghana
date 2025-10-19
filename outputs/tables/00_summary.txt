@@ -1,0 +1,36 @@
+$summary_numeric
+      AGP                  FD              GCF          INF_final     
+ Min.   :7.239e+09   Min.   : 3.657   Min.   : 9.90   Min.   : 4.865  
+ 1st Qu.:8.795e+09   1st Qu.: 9.381   1st Qu.:16.45   1st Qu.: 9.971  
+ Median :9.779e+09   Median :13.056   Median :20.51   Median :12.372  
+ Mean   :1.037e+10   Mean   :12.100   Mean   :20.28   Mean   :17.054  
+ 3rd Qu.:1.170e+10   3rd Qu.:15.481   3rd Qu.:23.99   3rd Qu.:18.043  
+ Max.   :1.518e+10   Max.   :18.072   Max.   :29.00   Max.   :41.509  
+ NA's   :16                                           NA's   :9       
+   EXR_final          LAB_final   
+ Min.   : 0.03262   Min.   :  55  
+ 1st Qu.: 0.24004   1st Qu.:2259  
+ Median : 0.92386   Median :2860  
+ Mean   : 2.12985   Mean   :2858  
+ 3rd Qu.: 3.51012   3rd Qu.:3741  
+ Max.   :11.02041   Max.   :4689  
+                    NA's   :1     
+
+$summary_logs
+    log_AGP          log_FD         log_GCF         log_INF       
+ Min.   :22.70   Min.   :1.297   Min.   :2.293   Min.   :0.04751  
+ 1st Qu.:22.90   1st Qu.:2.239   1st Qu.:2.800   1st Qu.:0.09505  
+ Median :23.00   Median :2.569   Median :3.021   Median :0.11664  
+ Mean   :23.04   Mean   :2.405   Mean   :2.977   Mean   :0.15375  
+ 3rd Qu.:23.18   3rd Qu.:2.740   3rd Qu.:3.178   3rd Qu.:0.16588  
+ Max.   :23.44   Max.   :2.894   Max.   :3.367   Max.   :0.34720  
+ NA's   :16                                      NA's   :9        
+    log_EXR            log_LAB     
+ Min.   :-3.42296   Min.   :4.007  
+ 1st Qu.:-1.42893   1st Qu.:7.723  
+ Median :-0.07924   Median :7.959  
+ Mean   :-0.17922   Mean   :7.815  
+ 3rd Qu.: 1.25009   3rd Qu.:8.227  
+ Max.   : 2.39975   Max.   :8.453  
+                    NA's   :1      
+
